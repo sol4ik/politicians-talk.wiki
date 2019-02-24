@@ -1,1 +1,1 @@
-Politicians talk (c) _solka13Lenio_
+Politicians talk _ by solka13Lenio_
