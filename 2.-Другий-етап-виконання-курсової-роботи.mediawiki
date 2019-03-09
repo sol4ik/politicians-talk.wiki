@@ -74,4 +74,9 @@
         "ideas": [("army", ["politician #1 name"]), ("legal Russian language", ["politician #1 name", "politician #2 name"])]
         }
     }
+----
 
+===Опис модулів, які будуть використовуватися для роботи з даними===
+====Beautiful Soup====
+
+====json====
