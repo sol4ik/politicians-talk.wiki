@@ -45,12 +45,33 @@
 Програма отримує та працює із даними у форматах .htm, .list та .json.
 ====.htm====
 .htm файли містять стенограми плнарних засідань Верховної Ради і вони є вхідними даними для системи.
-Структура .htm файлів складається лише із <p> тегів. Наприклад,
-&lt;p align&#61;center&gt;ЗАСІДАННЯ ПЕРШЕ&lt;/p&gt;
-&lt;p align&#61;center&gt;Сесійний зал Верховної Ради України&lt;/p&gt;
-&lt;p align&#61;center&gt;27 листопада 2014 року, 12 година&lt;/p&gt;
+Структура .htm файлів складається лише із p-тегів. Наприклад,
+    <p align=center>ЗАСІДАННЯ ПЕРШЕ</p>
+    <p align=center>Сесійний зал Верховної Ради України</p>
+    <p align=center>27 листопада 2014 року, 12 година</p>
 
 ====.list====
-Файл .list містить посилання на кожну із стенограм  
+Файл .list містить список посилань на кожну із стенограм. Наприклад,
+    http://data.rada.gov.ua/ogd/zal/agenda/skl1/sten/19900515.htm
+    http://data.rada.gov.ua/ogd/zal/agenda/skl1/sten/19900515-1.htm
+    http://data.rada.gov.ua/ogd/zal/agenda/skl1/sten/19900516.htm
 
 ====.json====
+Файли .json будуть створюватися у процесі роботи програми і збегіратимуть інформацію про політиків та скикання.
+Наприклад,
+    {"Politician": {
+        "name":"Politician name",
+        "skl": [7, 8],
+        "presence": [("08.03.2019", True), ("26.02.2019", False)],
+        "ideas": [("army", ["08.03.2019", "26.02.2019"]), ("legal Russian language", ["26.02.019"])]
+        }
+    }
+
+    {"Skl": {
+        "number": 8,
+        "politicians_number": 358,
+        "politicians_list": [("politician #1 name", "link"), ("politician #2 name", "link")],
+        "ideas": [("army", ["politician #1 name"]), ("legal Russian language", ["politician #1 name", "politician #2 name"])]
+        }
+    }
+
