@@ -27,7 +27,7 @@
 
 ----
 === Діаграми структур даних, необхідні для вирішення завдань дослідження===
-[[diagram/cw.png]]
+[[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/cw.jpg]]
 ====Session====
 ====Idea====
 ====Politician====
