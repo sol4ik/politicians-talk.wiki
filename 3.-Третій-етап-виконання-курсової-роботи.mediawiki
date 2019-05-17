@@ -26,4 +26,11 @@
 ----
 
 === Діаграма структур даних, необхідних для вирішення завдань дослідження===
+Діаграма взаємозв'язків та функціоналу класів Session, Analyser, Convocation, Politican та Idea. 
 [[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/cw.png]]
+
+Діаграма функціоналу класу Analyser.
+[[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/analyser.png]]
+
+Виняток ParseError, який успадковується від базового Exception.
+[[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/exception.png]]
