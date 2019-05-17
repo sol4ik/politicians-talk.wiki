@@ -31,8 +31,8 @@
 
 Діаграма функціоналу класу Analyser.
 
-[[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/analyser.png]]
+[[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/analyser.png|center]]
 
 Виняток ParseError, який успадковується від базового Exception.
 
-[[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/exception.png]]
+[[https://github.com/solka13Lenio/politicians-talk/blob/master/diagrams/exception.png|center]]
