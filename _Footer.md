@@ -1,1 +1,1 @@
-Politicians talk _by solka13Lenio_
+Politicians talk _by sol4ik_
